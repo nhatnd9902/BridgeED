@@ -1,0 +1,25 @@
+{
+  "watch": [
+    "server.js",
+    "src/",
+    ".env"
+  ],
+  "ext": "js,json,env",
+  "ignore": [
+    "node_modules/",
+    "uploads/",
+    "logs/",
+    "tests/",
+    "*.test.js",
+    "*.spec.js"
+  ],
+  "delay": "1000",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "events": {
+    "start": "echo '🚀 Starting server...'",
+    "restart": "echo '🔄 Server restarted due to file changes'"
+  },
+  "verbose": true
+}

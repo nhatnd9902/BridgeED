@@ -1,0 +1,2 @@
+# Keep this directory
+# This file ensures the uploads directory is tracked by Git while ignoring its contents
